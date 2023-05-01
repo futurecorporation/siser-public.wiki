@@ -31,8 +31,14 @@ Billing offset: 1 days
 Reminder offset: 1 days
 collection period: 2 days
 
-Picture Here
+![](./dr-plan.png)
  
+### TEST Resource
+
+Please check the following URL to find the test-card numbers and etc.
+
+https://docs.digitalriver.com/digital-river-api/developer-resources/testing-scenarios#testing-standard-payment-methods
+
 ### PLEASE BE NOTICED
 Due to ongoing features development, there may be significant changes to the database schema and data. Sometimes, the data on the test website may be reset.
 
