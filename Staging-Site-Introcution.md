@@ -45,8 +45,8 @@ Due to ongoing features development, there may be significant changes to the dat
 ### Coupon
 Not supported
 
-### Financial Report
-Not supported because not available on DigitalRiver's test site.
+### Finacial Report
+Not supported because APIs are not available on DigitalRiver's test site.
 
 ### Plan
 Update price will not affect existing subscriptions.
